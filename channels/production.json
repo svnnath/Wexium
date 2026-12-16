@@ -3,26 +3,26 @@
   "channel": "production",
   "repository": "https://github.com/svnnath/Wexium",
   "bootstrap": {
-    "version": 1000000,
-    "size": 1936924,
+    "version": 1000001,
+    "size": 1937580,
     "uncompressedSize": 5228032,
-    "sha256": "47b396e41a03b5c4dd26fd7a327e550353f3bbdce9163a549b2db98b3afe8729",
-    "compressedSha256": "3d5132b32fc505249256647ab7bbe3b1f0bfc85a18d3d51fb5cc1a5ff3a3f02b",
-    "url": "https://github.com/svnnath/Wexium/releases/download/build-1100002/Wexium.exe.xz"
+    "sha256": "d1113d5d021961c973eae388f5972b5a8c19edab910702d9348963fa190feeb1",
+    "compressedSha256": "a662d8402f1e4717a60dd81c29aec06bf2062263637fa7bcf0d95b29ec452607",
+    "url": "https://github.com/svnnath/Wexium/releases/download/build-1100003/Wexium.exe.xz"
   },
   "runtime": {
-    "version": 1100002,
-    "releaseTag": "build-1100002",
-    "manifestUrl": "https://svnnath.github.io/Wexium/manifests/1100002.xml",
-    "manifestSha256": "f0b8c0592925f5f9bd6de8b6571cf53125b81921e6cbb803a401733f7ee0125b",
+    "version": 1100003,
+    "releaseTag": "build-1100003",
+    "manifestUrl": "https://svnnath.github.io/Wexium/manifests/1100003.xml",
+    "manifestSha256": "dea8b605b3726d54d9440b2c2ae2eba3893f681a3371b9d6744dcc9c156217f2",
     "fullArchive": {
-      "fileName": "wexium-runtime-1100002.zip",
-      "url": "https://github.com/svnnath/Wexium/releases/download/build-1100002/wexium-runtime-1100002.zip",
-      "compressedSize": 291412600,
-      "uncompressedSize": 695564501,
-      "sha256": "98697b2234b915185aeefe928d053dde5f5c9be550bedc75f543f214ce80a659"
+      "fileName": "wexium-runtime-1100003.zip",
+      "url": "https://github.com/svnnath/Wexium/releases/download/build-1100003/wexium-runtime-1100003.zip",
+      "compressedSize": 291442714,
+      "uncompressedSize": 695643413,
+      "sha256": "1aabcf86bb27d3fb108567805b9106dcab0ba34dd5ad99fc0fcecadded5bb3aa"
     }
   },
   "minCompatibleBootstrapVersion": 1000000,
-  "publishedAtUtc": "2026-12-16T04:52:16.6850049Z"
+  "publishedAtUtc": "2026-12-16T05:48:04.8752836Z"
 }
