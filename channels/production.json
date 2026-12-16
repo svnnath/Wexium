@@ -3,26 +3,26 @@
   "channel": "production",
   "repository": "https://github.com/svnnath/Wexium",
   "bootstrap": {
-    "version": 1000001,
-    "size": 1937580,
-    "uncompressedSize": 5228032,
-    "sha256": "d1113d5d021961c973eae388f5972b5a8c19edab910702d9348963fa190feeb1",
-    "compressedSha256": "a662d8402f1e4717a60dd81c29aec06bf2062263637fa7bcf0d95b29ec452607",
-    "url": "https://github.com/svnnath/Wexium/releases/download/build-1100003/Wexium.exe.xz"
+    "version": 1000002,
+    "size": 2147652,
+    "uncompressedSize": 5554176,
+    "sha256": "efd4632c4b592b3de0da52480373dc68e04921cb6c235cc6f3dee4f6cde014a8",
+    "compressedSha256": "3abddc8713d17e1bec05306568661a42cbe893ec1f7fcb589a953094ef9bcf0b",
+    "url": "https://github.com/svnnath/Wexium/releases/download/build-1100004/Wexium.exe.xz"
   },
   "runtime": {
-    "version": 1100003,
-    "releaseTag": "build-1100003",
-    "manifestUrl": "https://svnnath.github.io/Wexium/manifests/1100003.xml",
-    "manifestSha256": "dea8b605b3726d54d9440b2c2ae2eba3893f681a3371b9d6744dcc9c156217f2",
+    "version": 1100004,
+    "releaseTag": "build-1100004",
+    "manifestUrl": "https://svnnath.github.io/Wexium/manifests/1100004.xml",
+    "manifestSha256": "56d4a2028de79989453abdee0c36f90ced8de51eca7277cd719418acf1a5e9ef",
     "fullArchive": {
-      "fileName": "wexium-runtime-1100003.zip",
-      "url": "https://github.com/svnnath/Wexium/releases/download/build-1100003/wexium-runtime-1100003.zip",
-      "compressedSize": 291442714,
+      "fileName": "wexium-runtime-1100004.zip",
+      "url": "https://github.com/svnnath/Wexium/releases/download/build-1100004/wexium-runtime-1100004.zip",
+      "compressedSize": 291443133,
       "uncompressedSize": 695643413,
-      "sha256": "1aabcf86bb27d3fb108567805b9106dcab0ba34dd5ad99fc0fcecadded5bb3aa"
+      "sha256": "79f56a0171b2f8754f0bd15370fe067274cd4ce43dddfa0a6f84d59b315420e7"
     }
   },
-  "minCompatibleBootstrapVersion": 1000000,
-  "publishedAtUtc": "2026-12-16T05:48:04.8752836Z"
+  "minCompatibleBootstrapVersion": 1000002,
+  "publishedAtUtc": "2026-12-16T16:58:49.3334918Z"
 }
