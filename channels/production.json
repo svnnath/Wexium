@@ -3,26 +3,26 @@
   "channel": "production",
   "repository": "https://github.com/svnnath/Wexium",
   "bootstrap": {
-    "version": 1000002,
-    "size": 2147652,
-    "uncompressedSize": 5554176,
-    "sha256": "efd4632c4b592b3de0da52480373dc68e04921cb6c235cc6f3dee4f6cde014a8",
-    "compressedSha256": "3abddc8713d17e1bec05306568661a42cbe893ec1f7fcb589a953094ef9bcf0b",
-    "url": "https://github.com/svnnath/Wexium/releases/download/build-1100004/Wexium.exe.xz"
+    "version": 1000003,
+    "size": 2151880,
+    "uncompressedSize": 5572096,
+    "sha256": "463f1c03c50f0c7f49f46d2a20aa316790d5f58887083a9f0afffd3bc078e08c",
+    "compressedSha256": "5ec44b7c5b862321f9a8f9b0e63d3f1ded498f83f6a46413b16e0d0463c0cc20",
+    "url": "https://github.com/svnnath/Wexium/releases/download/build-1100005/Wexium.exe.xz"
   },
   "runtime": {
-    "version": 1100004,
-    "releaseTag": "build-1100004",
-    "manifestUrl": "https://svnnath.github.io/Wexium/manifests/1100004.xml",
-    "manifestSha256": "56d4a2028de79989453abdee0c36f90ced8de51eca7277cd719418acf1a5e9ef",
+    "version": 1100005,
+    "releaseTag": "build-1100005",
+    "manifestUrl": "https://svnnath.github.io/Wexium/manifests/1100005.xml",
+    "manifestSha256": "af48896a2accc745302bc45e77640233b8ca50bb443f57c058e5b9a55498a784",
     "fullArchive": {
-      "fileName": "wexium-runtime-1100004.zip",
-      "url": "https://github.com/svnnath/Wexium/releases/download/build-1100004/wexium-runtime-1100004.zip",
-      "compressedSize": 291443133,
+      "fileName": "wexium-runtime-1100005.zip",
+      "url": "https://github.com/svnnath/Wexium/releases/download/build-1100005/wexium-runtime-1100005.zip",
+      "compressedSize": 291443136,
       "uncompressedSize": 695643413,
-      "sha256": "79f56a0171b2f8754f0bd15370fe067274cd4ce43dddfa0a6f84d59b315420e7"
+      "sha256": "882c8699ccc9963432672c77a35f9a7e38836af45a1c61cd35fec68492f6392c"
     }
   },
   "minCompatibleBootstrapVersion": 1000002,
-  "publishedAtUtc": "2026-12-16T16:58:49.3334918Z"
+  "publishedAtUtc": "2026-12-17T02:00:33.3872875Z"
 }
